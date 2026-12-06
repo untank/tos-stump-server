@@ -1,0 +1,207 @@
+[zh-cn]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump 是开源的数字漫画、漫画与电子书服务器，支持 OPDS 与 Web 阅读。它可以扫描媒体库、自动识别系列与卷、管理元数据与封面、记录阅读进度，并提供书单/收藏、搜索、用户与权限、书友会讨论和移动端友好的阅读界面。数据保存在应用数据目录的 SQLite 数据库中，媒体文件放在媒体库目录。"
+release_note = "首个版本：基于 Docker Hub 镜像 aaronleopold/stump:0.1.14，以非 root（UID/GID 1000）单容器运行。支持漫画/电子书库扫描、OPDS、Web 阅读、元数据与阅读进度；配置与 SQLite 保存在 DockerAppData/stump-server/config，媒体库为 DockerAppData/stump-server/data。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。配置与 SQLite 数据库保存在 DockerAppData/stump-server/config，媒体库为 DockerAppData/stump-server/data，目录需对 UID/GID 1000 可写。首次打开完成初始化并创建管理员账号。请把漫画/电子书放入媒体库，或把已有目录软链到该路径。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[zh-hk]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump 是开源的数字漫画、漫画与电子书服务器，支持 OPDS 与 Web 阅读。它可以扫描媒体库、自动识别系列与卷、管理元数据与封面、记录阅读进度，并提供书单/收藏、搜索、用户与权限、书友会讨论和移动端友好的阅读界面。数据保存在应用数据目录的 SQLite 数据库中，媒体文件放在媒体库目录。"
+release_note = "首个版本：基于 Docker Hub 镜像 aaronleopold/stump:0.1.14，以非 root（UID/GID 1000）单容器运行。支持漫画/电子书库扫描、OPDS、Web 阅读、元数据与阅读进度；配置与 SQLite 保存在 DockerAppData/stump-server/config，媒体库为 DockerAppData/stump-server/data。"
+important = "需要 DockerEngine（缺失时应用中心会自动安装）。配置与 SQLite 数据库保存在 DockerAppData/stump-server/config，媒体库为 DockerAppData/stump-server/data，目录需对 UID/GID 1000 可写。首次打开完成初始化并创建管理员账号。请把漫画/电子书放入媒体库，或把已有目录软链到该路径。界面为纯 HTTP，暴露公网前请配置带 TLS 的反向代理。"
+
+[en-us]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ko-kr]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ja-jp]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[de-de]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[fr-fr]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[it-it]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[es-es]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[hu-hu]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[pl-pl]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[tr-tr]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ru-ru]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[pt-pt]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[cs-cz]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[da-dk]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[nl-nl]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[nb-no]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[sv-se]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[el-gr]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ro-ro]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[th-th]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[vi-vn]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[id-id]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[ar-sa]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."
+
+[he-il]
+name = "Stump"
+auth = "Lesmor"
+version = "0.1.14-1"
+descript = "Stump is an open-source comics, manga and digital book server with OPDS and a web reader. It scans a media library, recognizes series and volumes, manages metadata and covers, tracks reading progress, and provides collections, search, users and permissions, book-club discussions and a mobile-friendly reader. Data is stored in a SQLite database in the application data directory, while books live in the media library directory."
+release_note = "First release: based on the Docker Hub image aaronleopold/stump:0.1.14, running as a single non-root container (UID/GID 1000). Comics/e-book library scanning, OPDS, web reader, metadata and reading progress. Config and SQLite live in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data."
+important = "DockerEngine required. Configuration and the SQLite database are stored in DockerAppData/stump-server/config. The media library is DockerAppData/stump-server/data. Both directories must be writable by UID/GID 1000. The first visit completes setup and creates the administrator account. Put comics/e-books in the media library or symlink an existing folder there. Plain HTTP. Use a TLS reverse proxy before exposing it online."

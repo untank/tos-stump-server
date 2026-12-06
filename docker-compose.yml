@@ -1,0 +1,32 @@
+services:
+  stump-server:
+    image: aaronleopold/stump:0.1.14
+    container_name: stump-server
+    restart: unless-stopped
+    ports:
+      - "18093:10801"
+    user: "1000:1000"
+    entrypoint: ["/app/stump"]
+    environment:
+      - "TZ=Asia/Shanghai"
+      - "STUMP_CONFIG_DIR=/config"
+      - "STUMP_CLIENT_DIR=/app/client"
+      - "STUMP_PORT=10801"
+      - "STUMP_IN_DOCKER=true"
+      - "STUMP_PROFILE=release"
+      - "PDFIUM_PATH=/opt/pdfium/lib/libpdfium.so"
+      - "API_VERSION=v1"
+    volumes:
+      - "/Volume1/DockerAppData/stump-server/config:/config"
+      - "/Volume1/DockerAppData/stump-server/data:/data"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -O /dev/null http://127.0.0.1:10801/ || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+
+x-app-meta:
+  web:
+    port: 18093
+    protocol: http
